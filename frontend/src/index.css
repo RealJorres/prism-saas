@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* small helpers */
+:root {
+  --main-padding: 1.25rem;
+
+}
+html { scroll-behavior: smooth; }
